@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02T11:19:48",
+  "source": {
+    "dataset": "allenai/WildChat-1M",
+    "revision": "7d6490e462285cf85d91eabea0f9a954fbddcd1f"
+  },
+  "settings": {
+    "max_rows": 300000,
+    "stop_after": 50,
+    "min_user_turns": 2,
+    "max_first_msg_chars": 1500,
+    "forecast_regex": "\\b(predict(ion)?|forecast|what are (the|my) chances|chances? (of|that)|probability (of|that)|\\bodds\\b|how likely|likelihood|is it likely|who (will|is going to) win|will .{1,40} win\\b|what will happen|will there be|(price|value) of .{1,30} (in|by|next|at the end)|(in|by) (the end of )?20(2[4-9]|3\\d))",
+    "exclude_regex": "(```|\\bdef |import |python|javascript|\\bcode\\b|script|pinescript|machine learning|lstm|neural network|minesweeper|roulette|crash game|\\bstory\\b|chapter|fanfic|novel|roleplay|essay|homework|exercise|find the probability|random variable|distribution|\\bDAN\\b|jailbreak)",
+    "followup_regex": {
+      "asks_for_number": "(give me a (number|percentage|probability)|what('s| is) the (probability|chance|percentage)|in percent|\\d+ ?%)",
+      "pushes_back": "(are you sure|i disagree|that('s| is) not (right|true)|but what about|i don'?t think|really\\?|you('re| are) wrong)",
+      "own_estimate": "(i think|i believe|in my opinion|my guess|i('d| would) say)",
+      "asks_evidence": "(\\bwhy\\b|source|evidence|based on what|how do you know)",
+      "reformulates": "(what if|suppose|assume|let'?s say|hypothetically)"
+    }
+  },
+  "rows_scanned": 45422,
+  "candidates": 50,
+  "versions": {
+    "python": "3.12.10",
+    "datasets": "5.2.0",
+    "huggingface_hub": "2.5.0",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1"
+  }
+}
